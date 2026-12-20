@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://myplanettravel.pp.ua/sitemap.xml
