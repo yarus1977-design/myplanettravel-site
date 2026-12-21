@@ -76,3 +76,8 @@
     bottom:6px;
   }
 }
+
+
+/* Trevi framing fix: show the complete mascot without cropping */
+.trevi-contained{object-fit:contain!important;object-position:center!important;background:#f7fbfb;padding:14px;}
+@media(max-width:720px){.trevi-contained{aspect-ratio:4/3!important;height:auto!important;object-fit:contain!important;padding:10px;}}
