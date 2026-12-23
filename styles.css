@@ -81,3 +81,46 @@
 /* Trevi framing fix: show the complete mascot without cropping */
 .trevi-contained{object-fit:contain!important;object-position:center!important;background:#f7fbfb;padding:14px;}
 @media(max-width:720px){.trevi-contained{aspect-ratio:4/3!important;height:auto!important;object-fit:contain!important;padding:10px;}}
+
+
+/* MY PLANET TRAVEL — mobile and transparent mascot refinements */
+.trevi-contained,
+.split>img.trevi-contained{
+  object-fit:contain!important;
+  object-position:center!important;
+  background:transparent!important;
+  padding:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+}
+@media(max-width:720px){
+  .hero{min-height:700px;background-position:56% center}
+  .hero-content{
+    position:relative;z-index:3;
+    width:calc(100% - 36px)!important;max-width:none!important;
+    margin:0 18px!important;padding:42px 0 245px!important;
+  }
+  .hero-content h1{
+    max-width:100%;font-size:clamp(30px,7.8vw,36px)!important;
+    line-height:1.12;overflow-wrap:normal;word-break:normal;
+  }
+  .hero-content h1 .brand-nowrap{
+    white-space:nowrap;font-size:.78em;letter-spacing:-.035em;
+  }
+  .hero-content p{max-width:100%;font-size:15px;line-height:1.55}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;max-width:100%}
+  .hero-actions .btn{min-height:48px;padding:12px 15px;font-size:12px}
+  .hero-trevi{
+    z-index:2;right:10px;bottom:10px;height:205px;
+    width:auto;max-width:44%;object-fit:contain;object-position:right bottom;
+  }
+  .mobile-cta{padding:7px 14px;min-height:66px}
+  .mobile-cta .btn{min-height:52px}
+}
+@media(max-width:420px){
+  .hero{min-height:680px}
+  .hero-content{padding:38px 0 220px!important}
+  .hero-content h1{font-size:clamp(29px,7.5vw,32px)!important}
+  .hero-content h1 .brand-nowrap{font-size:.76em}
+  .hero-trevi{height:180px;max-width:41%;right:8px;bottom:8px}
+}
